@@ -1,0 +1,20 @@
+canonical_identifier: bkk:krp/KR4f0055/SBCK/v1/juan/0
+seq: 0
+front:
+  text: 結埼亭詩集目錄
+  hash: sha256:20de10b03077014ea73d3187e9dfc50b4f3917a58293250a85a23fc19d24837e
+  markers:
+  - {type: page-break, offset: 0, content: '', id: KR4f0055_SBCK_000-1a}
+body:
+  text: 卷一祥琴集句餘唱和集卷二虬􅇧集杪秋江行集卷三七峯草堂唱和集五甲集卷四抄詩集百五春光集卷五吳船集韓江唱和苐二集卷六偸兒棄餘集卷七漫興初集漫興二集卷八望歲集采蕺齊集西笑集卷九雙韮山房夏課帖􅀴餘事集病月集卷十度嶺集
+  hash: sha256:d1970dec57167bd15844723c0361b4bea6456ce674d4087ea00f59b01cdd1b5c
+metadata:
+  title: 鮚埼亭詩集
+  edition:
+    short: SBCK
+    label: 【四部叢刊】
+  date: '2015-09-11 18:02:54.664301'
+  source:
+    repository: kanripo
+    path: KR4f0055/KR4f0055_000.txt
+hash: sha256:f6823b628579df94b01078a4f500a95ebe57fd6be30f86cc46a1acd7d41042fd
