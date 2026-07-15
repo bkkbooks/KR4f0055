@@ -6,6 +6,8 @@ markers:
 
       ', id: KR4f0055_krp_000-bkkkrnewl1}
   - {type: line-break, offset: 0, content: '', id: KR4f0055_SBCK_000-1a01}
+  - {type: substitution, offset: 1, original: 埼, replacement: 崎, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-19965}}
+  - {type: substitution, offset: 6, original: 錄, replacement: 録, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-20840}}
   body:
   - {type: 'kr:newline', offset: 0, content: '
 
@@ -75,6 +77,7 @@ markers:
       ', id: KR4f0055_krp_000-bkkkrnewl13}
   - {type: line-break, offset: 56, content: '', id: KR4f0055_SBCK_000-1b03}
   - {type: indent, offset: 56, content: 　　, id: KR4f0055_krp_000-bkkind15}
+  - {type: substitution, offset: 56, original: 偸, replacement: 偷, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-19785}}
   - {type: 'kr:newline', offset: 61, content: '
 
       ', id: KR4f0055_krp_000-bkkkrnewl14}
@@ -108,6 +111,7 @@ markers:
       ', id: KR4f0055_krp_000-bkkkrnewl19}
   - {type: line-break, offset: 85, content: '', id: KR4f0055_SBCK_000-1b09}
   - {type: indent, offset: 85, content: 　　, id: KR4f0055_krp_000-bkkind24}
+  - {type: substitution, offset: 86, original: 韮, replacement: 韭, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-16897}}
   - {type: indent, offset: 91, content: 　, id: KR4f0055_krp_000-bkkind25}
   - {type: variant, offset: 92, length: 1, content: 經, SBCK: 􅀴}
   - {type: indent, offset: 96, content: 　, id: KR4f0055_krp_000-bkkind26}
@@ -121,4 +125,4 @@ markers:
 
       ', id: KR4f0055_krp_000-bkkkrnewl21}
   back: []
-hash: sha256:4c0f617ae1e9c76226a29e1545b108d0842ed4509b4d7f704d29a6d9d69531d9
+hash: sha256:eaf7a805bcbac2efcaa4635f0d17d4f1161a9ff756e88498476ef1070d43b91e
